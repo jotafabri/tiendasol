@@ -1,4 +1,26 @@
-Este repositorio es la base para el Trabajo Práctico de la materia **Desarrollo de Software (DDS)** de la carrera **Ingeniería en Sistemas de Información** de la **UTN FRBA**. Se trata de un **monorepo** que integra una aplicación frontend con Create React App y un backend con Express, facilitando el desarrollo y la gestión de ambos proyectos en un único entorno.
+# 🛒 TiendaSol - Trabajo Práctico DDS (2°C, 2025)
+
+Este repositorio contiene el **Trabajo Práctico** desarrollado para el **2° Cuatrimestre del 2025** de la materia **Desarrollo de Software (DDS)** de la carrera **Ingeniería en Sistemas de Información** de la **UTN FRBA**.
+
+## 📋 Sobre el Proyecto
+
+El proyecto consiste en el desarrollo de una **aplicación web de e-commerce completa** que permite gestionar productos, usuarios y pedidos.  Esta implementado como un **monorepo** que integra tanto el frontend como el backend, aplicando los conceptos y buenas prácticas aprendidas durante la cursada.
+
+### 🎯 Objetivos del Trabajo Práctico
+
+- Aplicar principios de diseño de software y arquitectura de aplicaciones
+- Implementar una API RESTful robusta y escalable
+- Desarrollar una interfaz de usuario moderna y responsive
+- Gestionar un proyecto utilizando control de versiones y trabajo colaborativo
+- Aplicar testing y herramientas de calidad de código
+
+### 🛠️ Stack Tecnológico
+
+- **Frontend**: React (Create React App)
+- **Backend**: Node.js + Express. js
+- **Testing**: Cypress para pruebas E2E
+- **Gestión de código**: ESLint, npm workspaces
+- **Arquitectura**: Monorepo
 
 ## 📦 Estructura del Proyecto
 
